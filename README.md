@@ -16,6 +16,15 @@ after arming at +8%, exits on fading flow or after 800 slots. Tiny
 0.011 SOL probes on liquid curves keep the 20-coin round-trip
 guardrail. Deterministic: no clock, no randomness.
 
+## Practice
+
+On the kit dev window (grade-local, process driver): net PnL
++1.049 SOL over 60 coins / 64 round trips, max drawdown 10.0%,
+guardrails met — against -0.019 SOL for the equal-weight baseline
+and 0 for hold-cash. Tuned by iterating selectivity, stake and
+add cadence on this kit's harness; looser variants churned fees
+and lost, stricter ones missed the runners.
+
 ## Run
 
 The grader runs `node main.ts`; `strategy.ts` holds the logic and
